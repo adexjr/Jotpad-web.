@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jotpad | Thoughtfully Simple</title>
+    <style>
+        :root {
+            --bg: #0f172a; /* Deep Navy */
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --accent: #818cf8; /* Soft Indigo */
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Background Glow */
+        body::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(129, 140, 248, 0.15) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 10%;
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 80px 5% 40px;
+        }
+
+        .badge {
+            background: rgba(129, 140, 248, 0.1);
+            color: var(--accent);
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(129, 140, 248, 0.2);
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            max-width: 800px;
+            margin: 0 0 1.5rem 0;
+            line-height: 1.1;
+        }
+
+        p {
+            color: var(--text-muted);
+            max-width: 550px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* The App Preview Mockup */
+        .preview-container {
+            margin-top: 60px;
+            width: 90%;
+            max-width: 900px;
+            background: var(--card-bg);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        .mock-ui-header {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.2); }
+
+        .mock-content {
+            text-align: left;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 2;
+        }
+
+        .cursor {
+            border-left: 2px solid var(--accent);
+            margin-left: 4px;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Jotpad.</div>
+        <div><a href="#" class="btn-secondary" style="font-size: 0.8rem;">Login</a></div>
+    </nav>
+
+    <section class="hero">
+        <div class="badge">Version 2.0 Now Live</div>
+        <h1>Ideas wait for no one.<br>Catch them instantly.</h1>
+        <p>A premium, minimalist workspace designed to help you capture thoughts, organize tasks, and focus on what matters.</p>
+        
+        <div class="cta-group">
+            <a href="#" class="btn-primary">Download for Free</a>
+            <a href="#" class="btn-secondary">View Demo</a>
+        </div>
+
+        <div class="preview-container">
+            <div class="mock-ui-header">
+                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            </div>
+            <div class="mock-content">
+                <span style="color: var(--text); font-weight: 600; font-size: 1.2rem;">My Big Project Idea</span><br>
+                1. Minimalist design for maximum focus<br>
+                2. Real-time cloud synchronization<br>
+                3. Markdown support for power users<span class="cursor"></span>
+            </div>
+        </div>
+    </section>
+
+</body>
+          </html>
+          
